@@ -1,0 +1,113 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Browse our latest products",
+            "heading_size": "h0"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop all",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "button"
+      ],
+      "settings": {
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_8rNUAW": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<style>\n\n  .m-section__description {\n      font-size: 18px;\n  }\n  .select_form_btn .active {\n      opacity: 1;\n  }\n  .select_form_btn h3 {\n      opacity: 0.5;\n  }\n  .select_form_btn {\n      display: flex;\n      justify-content: center;\n      gap: 20px;\n      align-items: center;\n      margin-bottom: 50px;\n  }\n  .form_heading.center {\n      text-align: center;\n      margin-bottom: 25px;\n  }\n  .wholesale-form-main .form-successfully-submited-message {\n      display: block;\n      text-align: center;\n  }\n  .switch {\n      display: inline-block;\n      position: relative;\n      width: 50px;\n      height: 25px;\n      border-radius: 20px;\n      background: #dfd9ea;\n      transition: background 0.28s cubic-bezier(0.4, 0, 0.2, 1);\n      vertical-align: middle;\n      cursor: pointer;\n  }\n  .switch::before {\n      content: '';\n      position: absolute;\n      top: 1px;\n      left: 2px;\n      width: 22px;\n      height: 22px;\n      background: #fafafa;\n      border-radius: 50%;\n      transition: left 0.28s cubic-bezier(0.4, 0, 0.2, 1), background 0.28s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1);\n  }\n  .switch:active::before {\n      box-shadow: 0 2px 8px rgba(0,0,0,0.28), 0 0 0 20px rgba(128,128,128,0.1);\n  }\n  input:checked + .switch {\n      background: #dfd9ea;\n  }\n  input:checked + .switch::before {\n      left: 27px;\n      background: #fff;\n  }\n  input:checked + .switch:active::before {\n      box-shadow: 0 2px 8px rgba(0,0,0,0.28), 0 0 0 20px rgba(0,150,136,0.2);\n  }\n\n  \n  .form-successfully-submited-message {\n      color: #008000;\n  }\n\n  .wholesale-field-main .business_address, \n  .wholesale-field-main .submit, \n  .wholesale-field-main .message  {\n      width: 100%;\n  }\n  .wholesale-field-main > div, .preferred-contact-method > div {\n      margin-bottom: 25px;\n  }\n  .wholesale-form-main {\n      padding-top: 100px;\n  }\n  .wholesale-field-main input::placeholder {\n    opacity: 1;\n  }\n  .submit.wholesale-fields {\n      text-align: center;\n      margin-top: 20px;\n  }\n\n  @media(min-width: 991px){\n  .wholesale-field-main {\n      display: flex;\n      flex-wrap: wrap;\n      justify-content: space-between;\n  }\n  .wholesale-form-contents.b2b .business_address, .wholesale-field-main > div, .preferred-contact-method > div {\n        width: 48%;\n    }\n    .wholesale-field-main .product-interests {\n        width: 100%;\n        display: flex;\n        flex-wrap: wrap;\n    }\n    .wholesale-field-main .product-interests > div {\n        width: 33%;\n    }\n    .wholesale-field-main .product-interests > label {\n        width: 100%;\n    }\n    .wholesale-field-main .product-interests > label, .wholesale-field-main .order-volume > label, .wholesale-field-main .preferred-contact-method > label {\n        width: 100%;\n        font-weight: 600;\n        font-size: 18px;\n    }\n    .wholesale-field-main .preferred-contact-method {\n        display: flex;\n        width: 100%;\n        flex-wrap: wrap;\n        justify-content: space-between;\n    }\n  }\n  @media(max-width: 991px){\n    .wholesale-form-main {\n        padding-top: 50px;\n    }\n    .wholesale-field-main .product-interests > label, .wholesale-field-main .order-volume > label, .wholesale-field-main .preferred-contact-method > label {\n        font-weight: 600;\n        font-size: 16px;\n    }\n    .wholesale-field-main > div, .preferred-contact-method > div {\n        margin-bottom: 15px;\n    }\n    .select_form_btn {\n        margin-bottom: 30px;\n    }\n  }\n</style>\n<div class=\"wholesale-form-main\">\n  <div class=\"container\">\n      <div class=\"wholesale-form-container container-1170\">\n        <div class=\"wholesale-form-contents\">\n          <h2 class=\"form_heading center\">Wholesale Form</h2>\n            {% form 'contact' %}\n                {{ form.errors | default_errors }}\n    \n                <div class=\"wholesale-field-main {% if form.posted_successfully? %}form-submitted{% endif %}\">\n                    <div class=\"first-name wholesale-fields\">\n                        <input class=\"form-field form-field--input\" type=\"text\" name=\"contact[full_name]\" id=\"full-name\" placeholder=\"Full name*\" required />\n                    </div>\n    \n                    <div class=\"last-name wholesale-fields\">\n                        <input class=\"form-field form-field--input\" type=\"text\" name=\"contact[company_name]\" id=\"brand-or-company-name\" placeholder=\"Brand / Large Format Store Name*\" required />\n                    </div>\n    \n                    <div class=\"phone wholesale-fields\">\n                        <input class=\"form-field form-field--input\" type=\"tel\" name=\"contact[phone]\" id=\"phone\" required placeholder=\"Phone*\" />\n                    </div>\n    \n                    <div class=\"email wholesale-fields\">\n                        <input class=\"form-field form-field--input\" type=\"email\" name=\"contact[email]\" id=\"email\" required placeholder=\"Email*\" />\n                    </div>\n    \n                    <div class=\"company-individual wholesale-fields\">\n                        <select class=\"form-field form-field--input\" name=\"contact[company_individual]\" id=\"company-individual\" required>\n                            <option>Nature of your business*</option>\n                            <option value=\"Large Format Store\">Large Format Store</option>\n                            <option value=\"Distributor\">Distributor</option>\n                            <option value=\"Franchisee\">Franchisee</option>\n                            <option value=\"Retailer\">Retailer</option>\n                            <option value=\"wholesale\">wholesale</option>\n                            <option value=\"Re-sell\">Re-sell</option>\n                        </select>\n                    </div>\n    \n                    <div class=\"order-volume wholesale-fields\">\n                          <select class=\"form-field form-field--input\" name=\"contact[order_volume]\" id=\"order-volume\" required>\n                              <option value=\"\" disabled selected>Order Volume (Approximate):</option>\n                              <option value=\"1-50 pcs\">1-50 pcs</option>\n                              <option value=\"51-100 pcs\">51-100 pcs</option>\n                              <option value=\"101-250 pcs\">101-250 pcs</option>\n                              <option value=\"250-500 pcs\">250-500 pcs</option>\n                              <option value=\"500-1000 pcs\">500-1000 pcs</option>\n                          </select>\n                      </div>\n    \n                    <div class=\"submit wholesale-fields\">\n                        <input class=\"m-button m-button--primary\" type=\"submit\" value=\"Enquire now\" />\n                    </div>\n                </div>\n                {% if form.posted_successfully? %}\n                    <span class=\"form-successfully-submited-message\">Thanks for contacting us! We will get in touch with you shortly.</span>\n                {% endif %}\n            {% endform %}\n        </div>\n      </div>\n  </div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "1751529771b025dfe6": {
+      "type": "apps",
+      "blocks": {
+        "trustify_reviews_app_home_block_fwqpbb": {
+          "type": "shopify://apps/trustify-reviews/blocks/app-home-block/60d505af-e468-47cf-a184-a06ccd6703ac",
+          "settings": {
+            "rank": 0
+          }
+        }
+      },
+      "block_order": [
+        "trustify_reviews_app_home_block_fwqpbb"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "featured_collection",
+    "custom_liquid_8rNUAW",
+    "1751529771b025dfe6"
+  ]
+}

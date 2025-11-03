@@ -1,0 +1,135 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "bbuy_variant_bulk_add_to_cart_app_block_m9hNKV": {
+          "type": "shopify://apps/bbuy-variant-bulk-add-to-cart/blocks/app-block/516d813b-187a-4615-bdd7-86ae2cd79a2b",
+          "disabled": true,
+          "settings": {
+            "bulk_buy_btn_cls": ".product-form__submit button .button--full-width button--secondary",
+            "is_show_quantity": true,
+            "is_refresh_cart": true,
+            "bulk_buy_txt": "Bulk Add To Cart",
+            "bulk_add_card_txt": "Add To Cart"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "bbuy_variant_bulk_add_to_cart_app_block_m9hNKV",
+        "description",
+        "share"
+      ],
+      "custom_css": [
+        ".multivariants_block_last_holder_labels .multivariants_block_label_holder .multivariants_block_option_label {display: none !important;}",
+        ".multivariants_add_to_cart_button {background-color: #000; color: #fff; cursor: pointer; font-size: 16px; font-size-adjust: none; font-weight: 700; inset-area: none; overflow: hidden; padding: 11px 50px; text-align: center; text-transform: uppercase;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "custom_liquid_p4eFYG": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<!-- sections/colour-embed.liquid -->\n\n<div id=\"colour-embed-wrapper\">\n  <div id=\"embed\" class=\"colour-embed-container\"></div>\n</div>\n\n<script src=\"https://datahose-colour-journey.akzonobel.hosting/colour-journey-embed.global.js\"></script>\n\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    const embedContainer = document.querySelector('#embed');\n\n    if (embedContainer && typeof ColourJourneyEmbed !== \"undefined\") {\n      const embed = new ColourJourneyEmbed('#embed', {\n        vendorId: '5225d6f3-6a10-4c49-8b06-2a9d630fc7fb',\n\n        submitButtonLabel: \"Add to Basket\",\n\n        onSelectedProduct: (params) => {\n          console.log(\"Selected product:\", params);\n        },\n\n        onCheckAvailability: (sku) => {\n          return {\n            inStock: true,\n            stockAmount: 100\n          };\n        },\n\n        sendEvent: (event) => {\n          console.log(\"sendEvent triggered:\", event);\n        },\n\n        theme: {\n          mainColor: '#67A509',\n          font: 'Arial',\n          bgColor: '#ffffff',\n          fontPrimaryColor: '#000000',\n          buttonsBorderRadius: '5px'\n        },\n\n        colorCollections: {\n          preSelectedId: '15627',\n          allowUserSelection: false\n        },\n\n        locale: 'en-GB',\n        dataLocale: 'en-GB'\n      });\n    } else {\n      console.error(\"Embed target not found or ColourJourneyEmbed not loaded.\");\n    }\n  });\n</script>\n\n<style>\n  .colour-embed-container {\n    max-width: 100%;\n    padding: 20px;\n    background-color: #fff;\n    min-height: 300px; /* fallback space to ensure it's visible */\n  }\n</style>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_liquid_p4eFYG",
+    "related-products"
+  ]
+}
